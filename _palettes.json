@@ -1,0 +1,120 @@
+{
+    "nextPaletteID": 6,
+    "palettes": {
+        "custom1": {
+            "id": "custom1",
+            "name": "Custom",
+            "colors": [
+                "#000000",
+                "#FFFFFF",
+                "#FF2121",
+                "#B51A00",
+                "#FF8135",
+                "#FFF609",
+                "#F5EC00",
+                "#FFFBB9",
+                "#003FAD",
+                "#87F2FF",
+                "#8E2EC4",
+                "#561029",
+                "#5C406c",
+                "#E5CDC4",
+                "#91463d",
+                "#000000"
+            ],
+            "custom": true
+        },
+        "custom2": {
+            "id": "custom2",
+            "name": "Custom",
+            "colors": [
+                "#000000",
+                "#FFFFFF",
+                "#B51A00",
+                "#D95000",
+                "#FF8135",
+                "#FFA200",
+                "#BAA1BB",
+                "#78DC52",
+                "#003FAD",
+                "#9929BD",
+                "#C0C0C0",
+                "#000000",
+                "#CA804B",
+                "#EBA552",
+                "#91463d",
+                "#091D5C"
+            ],
+            "custom": true
+        },
+        "custom3": {
+            "id": "custom3",
+            "name": "Custom",
+            "colors": [
+                "#000000",
+                "#FFFFFF",
+                "#B51A00",
+                "#D95000",
+                "#FF8135",
+                "#FFF609",
+                "#249CA3",
+                "#78DC52",
+                "#003FAD",
+                "#87F2FF",
+                "#C0C0C0",
+                "#EBEBEB",
+                "#5C406c",
+                "#E5CDC4",
+                "#91463d",
+                "#000000"
+            ],
+            "custom": true
+        },
+        "custom4": {
+            "id": "custom4",
+            "name": "Custom",
+            "colors": [
+                "#000000",
+                "#FFFFFF",
+                "#B51A00",
+                "#D95000",
+                "#FF8135",
+                "#FFA200",
+                "#BAA1BB",
+                "#78DC52",
+                "#003FAD",
+                "#9929BD",
+                "#C0C0C0",
+                "#000000",
+                "#CA804B",
+                "#EBA552",
+                "#91463d",
+                "#091D5C"
+            ],
+            "custom": true
+        },
+        "custom5": {
+            "id": "custom5",
+            "name": "16",
+            "colors": [
+                "#000000",
+                "#FFFFFF",
+                "#B51A00",
+                "#D95000",
+                "#FF8135",
+                "#FFA200",
+                "#00C7FC",
+                "#78DC52",
+                "#003FAD",
+                "#9929BD",
+                "#C0C0C0",
+                "#000000",
+                "#CA804B",
+                "#EBA552",
+                "#91463d",
+                "#061138"
+            ],
+            "custom": true
+        }
+    }
+}
